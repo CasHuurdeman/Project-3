@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="myFirstWebstyle.css" />
+    <script src="store.js" async></script> <!--   async zorgt ervoor dat de js code en de html code apart
+     worden geladen ipv dat html op js moet wahcten-->
+    <meta charset="UTF-8">
+    <title>projectDSP</title>
+    <meta name="description" content="This is the description">
+</head>
+
+<body>
+
+<header class="mainHeader">
+    <nav class="nav mainNav">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="store.html">STORE</a></li>
+        </ul>
+
+        <hr>
+
+        <h1 class="title">My Website</h1>
+
+        <button class="button btn_header" type="button">BUTTOOOOOON</button>
+        <br> <!-- Line break -->
+        <br>
+        <button class="button btn_header btn-play" type="button">&#9658;</button>
+
+    </nav>
+</header>
+
+<section class="mainSection container"> <!-- these are two classes-->
+    <h2 class="sectionHeader">Bookstore</h2>
+    <div class="bookList container">
+        <div class="book-row">
+            <span class="list-item title-item"> Flatland</span>
+            <span class="list-item author-item"> Edwin A. Abbot </span>
+            <span class="list-item picture-item"><img class="bookPicture" src="images/flatland.jpg"></span>
+            <span class="list-item price-item"> €14.50</span>
+            <button class="button button-item shop-item-button list-item btn-primary" type="button"> ADD TO CART</button>
+        </div>
+        <div class="book-row">
+            <span class="list-item title-item"> Elements Of Computer Music</span>
+            <span class="list-item author-item">E. Richard Moore</span>
+            <span class="list-item picture-item"><img class="bookPicture" src="images/elementsOfComputerMusic.jpg"></span>
+            <span class="list-item price-item"> €20.50</span>
+            <button class="button button-item shop-item-button list-item btn-primary" type="button">ADD TO CART</button>
+        </div>
+        <div class="book-row">
+            <span class="list-item title-item"> Lord Of The Rings</span>
+            <span class="list-item author-item">J.R.R. Tolkien</span>
+            <span class="list-item picture-item"><img class="bookPicture" src="images/LOTR.jpg"></span>
+            <span class="list-item price-item"> €19.99</span>
+            <button class="button button-item shop-item-button list-item btn-primary" type="button">ADD TO CART</button>
+        </div>
+    </div>
+
+    <div class="cart container">
+        <h2 class="sectionHeader">CART</h2>
+        <div class="cart-row">
+            <span class="cart-item cart-header cart-column">ITEM</span>
+            <span class="cart-price cart-header cart-column">PRICE</span>
+            <span class="cart-quantity cart-header cart-column">QUANTITY</span>
+        </div>
+        <div class="cart-items">
+            <div class="cart-row">
+                <div class="cart-item    cart-column">
+                    <img class="cart-item-image" src="images/flatland.jpg">
+                    <span class="cart-item-title"> Flatland</span>
+                    <span class="cart-item-author"> Edwin A. Abbot </span>
+                </div>
+                <span class="cart-price cart-column"> €14.50</span>
+                <div class="cart-quantity cart-column">
+                    <input class="cart-quantity-input" type="number" value="1">
+                    <button class="button cart-quantity-button" type="button"> REMOVE</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-total">
+            <span class="cart-total-title">TOTAL</span>
+            <span class="cart-total-price"> €14.50</span>
+        </div>
+
+        <button class="button btn-primary button-purchase" type="button">PURCHASE</button>
+
+    </div>
+</section>
+
+<footer class="mainFooter"> <!--shows that this is the footer/bottom part-->
+    <div class="footerSection">
+        <h3 class="footerHeader">MyWebsite</h3>
+        <img src="images/sineWave.jpg" width="200">
+        <span> freq </span>
+        <input type="number" value="440">
+    </div>
+</footer>
+
+</body>
+
+</html>

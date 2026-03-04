@@ -1,0 +1,308 @@
+* {
+    box-sizing: border-box;
+    font-family: "Calibri";
+    color : #777;
+}
+
+html, body {
+    margin : 0;
+    padding : 0;
+    height: 100%;
+}
+
+.nav ul {
+    margin : 0;
+    padding : 0;
+}
+
+.nav li {
+    display: inline;
+    margin: 0;
+}
+
+.nav a{
+    display: inline-block;
+    padding: .2em;
+    color: white;
+    text-decoration: none;
+}
+
+.nav a:hover{
+    background-color: rgba(255,255,255,.3);
+}
+
+.mainNav {
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: lighter; /* bolded or not */
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+}
+
+.mainHeader {
+    color : white;
+    background-color: rgba(0,0,0,.6);
+    background-image: url(images/klaproos.jpg);
+    background-blend-mode: multiply;
+}
+
+
+.title {
+    color: rgb(240,240,240);
+}
+
+.mainSection {
+    margin: 1em;
+
+}
+
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom:212px; /* ugly way to push footer down*/
+    padding-left: 0.5em;
+}
+
+.klaproosImg {
+    float: left;
+    height: 180px;
+    width: 120px;
+    margin: 15px;
+    border-radius: 50%;
+}
+
+.sectionHeader {
+    font-size: 2em;
+    text-align: center;
+    color: red;
+}
+
+.mainFooter {
+    background-color: rgba(230, 40, 0, 1);
+    color: white;
+    padding: .25em 0;
+
+}
+
+.footerHeader {
+    color: white;
+}
+
+.footerSection {
+    margin: 15px;
+    align-items: center;
+    display: flex;
+}
+
+.flowerList{
+    margin: 15px 0;
+}
+
+.btn_header {
+
+    margin: .5em 15% 2em 15%;
+    color: white;
+    border: 2px solid cornflowerblue;
+    background-color: #ffffff20;
+    border-radius: 0;
+    font-size: 1em;
+    padding-left: 2em;
+    padding-right: 2em;
+}
+.btn_header:hover{
+    background-color: #ffffff55;
+}
+
+.btn-play{
+    display: block;
+    margin: 0 auto .5em auto;
+    color: cornflowerblue;
+    font-size: 2em;
+    border-radius: 50%;
+    padding: 0;
+    width: 100px;
+    height: 100px;
+}
+
+.button {
+    text-align: center;
+    vertical-align: middle;
+    padding: .67em;
+    cursor: pointer;
+}
+
+.flower-row {
+    border-bottom : 1px solid black;
+    /*padding: .5em 0 .5em 0;*/
+    padding-bottom: .5em;
+    margin-bottom: .5em;
+}
+
+.flower-row:last-child {
+    border-bottom: none;
+}
+
+.list-item {
+    display: inline-block;
+    padding-right: .5em;
+}
+
+.flower-item {
+    color: #555;
+    width: 17%;
+}
+
+.colour-item {
+    width: 23%;
+}
+
+.button-item {
+    width: 11%;
+}
+
+.btn-primary {
+    color: white;
+    background-color: cornflowerblue;
+    border: none;
+    border-radius: 0.3em;
+}
+
+.btn-primary:hover{
+    background-color: blue;
+    opacity: 0.7;
+}
+
+
+.book-row {
+    border-bottom : 1px solid black;
+    /*padding: .5em 0 .5em 0;*/
+    padding-bottom: .5em;
+    margin-bottom: .5em;
+}
+
+.title-item {
+    color: #555;
+    font-weight: bold;
+    font-size: 1.5em;
+    width: 25%;
+}
+
+.author-item {
+    font-size: 1.1em;
+    width: 19%;
+}
+
+.bookPicture {
+    width: 200px;
+}
+
+.picture-item {
+    width: 34%;
+}
+
+.price-item {
+    width: 9%;
+}
+
+.cart-header {
+    color: #555;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.cart-column {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+    margin-right: 1.5em;
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+.cart-row {
+    display: flex;
+}
+
+.cart-item{
+    width: 45%;
+}
+
+.cart-price{
+    color: #555;
+    width: 20%;
+    font-size: 1.2em;
+}
+
+.cart-quantity{
+    width: 35%;
+}
+
+.cart-item-title{
+    color: #555;
+    margin-left: .5em;
+    font-size: 1.2em;
+}
+.cart-item-author{
+    margin-left: 1em;
+}
+
+.cart-item-image{
+    width: 75px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.cart-quantity-input{
+    height: 34px;
+    width: 50px;
+    border-radius: 5px;
+    border: 1px solid cornflowerblue;
+    background-color: #eee;
+    color: #555;
+    padding: 0;
+    text-align: center;
+    font-size: 1.2em;
+    margin-right: 25px;
+}
+
+.cart-quantity-button{
+    color: white;
+    background-color: red;
+    opacity: 0.7;
+    border: none;
+    border-radius: 0.3em;
+}
+
+.cart-quantity-button:hover {
+    opacity: 1;
+}
+
+.cart-row:last-child{
+    border-bottom: 1px solid black;
+}
+.cart-row:last-child .cart-column{
+    border:  none;
+}
+
+.cart-total{
+    text-align: end;
+    margin-right: 25px;
+    margin-top: 20px;
+}
+
+.cart-total-title{
+    color: black;
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-right: 20px;
+}
+
+.cart-total-price{
+    color: #333;
+    font-size: 1.1em;
+}
+
+.button-purchase{
+    display: block;
+    margin: 40px auto 80px auto;
+    font-size: 1.75em;
+}
