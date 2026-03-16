@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Audio API test</title>
+    <script src="sketch.js" async></script>
+</head>
+<body>
+
+<label for="attack">Attack</label>
+<input
+        name="attack"
+        id="attack"
+        type="range"
+        min="0"
+        max="1"
+        value="0.2"
+        step="0.1" />
+
+<label for="release">Release</label>
+<input
+        name="release"
+        id="release"
+        type="range"
+        min="0"
+        max="1"
+        value="0.5"
+        step="0.1" />
+
+
+<label for="hz">Hz</label>
+<input
+        name="hz"
+        id="hz"
+        type="range"
+        min="660"
+        max="1320"
+        value="880"
+        step="1" />
+<label for="lfo">LFO</label>
+<input name="lfo" id="lfo" type="range" min="20" max="40" value="30" step="1" />
+
+
+
+
+
+<label for="duration">Duration</label>
+<input
+        name="duration"
+        id="duration"
+        type="range"
+        min="0"
+        max="2"
+        value="1"
+        step="0.1" />
+
+<label for="band">Band</label>
+<input
+        name="band"
+        id="band"
+        type="range"
+        min="400"
+        max="1200"
+        value="1000"
+        step="5" />
+
+
+<label for="bpm">BPM</label>
+<input
+        name="bpm"
+        id="bpm"
+        type="range"
+        min="60"
+        max="160"
+        value="120"
+        step="5" />
+
+<button id="playBtn" data-playing="false" role="switch" aria-checked="false">
+    <span>Play/Pause</span>
+</button>
+
+<!--    <canvas id="canvas1" width="640" height="640"></canvas>-->
+</body>
+</html>

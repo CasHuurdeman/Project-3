@@ -1,0 +1,17 @@
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/FFT/CMakeFiles/FFT.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/FFT/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/FFT/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/library/CMakeFiles/myLibrary.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/library/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/library/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/plot/CMakeFiles/plot.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/plot/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/plot/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/convoluteWAV/CMakeFiles/convoluteWAV.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/convoluteWAV/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/convoluteWAV/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/sweepPlot.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "FFT",
+					"jsonFile" : "directory-FFT-Debug-aedb1d1ca4ee4f3da5bf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "FFT",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "library",
+					"jsonFile" : "directory-library-Debug-73c165fbd1f03fdab753.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "library",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "plot",
+					"jsonFile" : "directory-plot-Debug-3ab676881c4f63a101c6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "plot",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "convoluteWAV",
+					"jsonFile" : "directory-convoluteWAV-Debug-c9fdbae981c7c222cdb6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "convoluteWAV",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "sweepPlot",
+					"jsonFile" : "directory-sweepPlot-Debug-afec128faa0a400e1ce2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "sweepPlot",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						2
+					],
+					"name" : "dsp",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "FFT",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "plot",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "convoluteWAV",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "sweepPlot",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "FFT::@119c6ae8fb41b5162ee3",
+					"jsonFile" : "target-FFT-Debug-8345b6e737797f647fca.json",
+					"name" : "FFT",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "convoluteWAV::@36a801fcd3d37595268a",
+					"jsonFile" : "target-convoluteWAV-Debug-25e144ab3e6039148ae1.json",
+					"name" : "convoluteWAV",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "myLibrary::@25993c7f548492bbc626",
+					"jsonFile" : "target-myLibrary-Debug-5df232e3fe630541cb43.json",
+					"name" : "myLibrary",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "plot::@c145a046ca529118533e",
+					"jsonFile" : "target-plot-Debug-804130657c8d2e275a14.json",
+					"name" : "plot",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "sweepPlot::@8ff6da06715e0d7190cd",
+					"jsonFile" : "target-sweepPlot-Debug-052b20c67cedc7cdcc13.json",
+					"name" : "sweepPlot",
+					"projectIndex" : 4
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug",
+		"source" : "C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
