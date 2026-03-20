@@ -1,0 +1,97 @@
+body{
+    margin: 0;
+}
+
+/*=======================HEADER====================*/
+.header {
+    position: sticky;
+    top: 0;
+    display: block;
+    vertical-align: center;
+    background-color: limegreen;
+}
+
+#home {
+    display: inline-block;
+    width: 15%;
+    text-align: center;
+}
+
+.navItem {
+    /*background-color: red;*/
+    text-align: center;
+    font-size: 1.5em;
+
+}
+
+.topNav {
+    width: 84%;
+    text-align: center;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.topNav li{
+    display: inline-block;
+    width: 30%;
+}
+
+hr{
+    margin-bottom: 0;
+}
+
+/*!*=======================SIDENAV====================*!*/
+
+/*.sideNav {*/
+/*    !*visibility: hidden;*!*/
+/*    position: fixed;*/
+/*    display: inline-block;*/
+/*    width: 20%;*/
+/*    height: 100%;*/
+/*    margin: 0;*/
+/*    background-color: palevioletred;*/
+
+/*}*/
+
+/*h2 {*/
+/*    margin-left: 15px;*/
+/*    background-color: blue;*/
+/*    font-size: 2em;*/
+/*}*/
+
+/*.sideNav li{*/
+/*    display: block;*/
+/*    background-color: yellow;*/
+/*    height: 50px;*/
+/*}*/
+
+/*!*================INFORMATION=================*!*/
+
+/*.mainSection {*/
+/*    !*position: absolute;*!*/
+/*    margin-left: 20%;*/
+/*    width: 45%;*/
+/*    display: inline-block;*/
+/*    background-color: cornflowerblue;*/
+/*    vertical-align: top;*/
+/*}*/
+
+/*h1 {*/
+/*    margin-left: 15px;*/
+/*    background-color: blue;*/
+/*    font-size: 2em;*/
+/*}*/
+
+/*!*===================TOOLS/BIJLAGEN==================*!*/
+
+/*.toolSection {*/
+/*    display: inline-block;*/
+/*    width: 34%;*/
+/*    background-color: cornflowerblue;*/
+/*    vertical-align: top;*/
+/*    text-align: center;*/
+/*}*/
+
+/*.tool{*/
+/*    margin-right: 5%;*/
+/*}*/

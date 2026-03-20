@@ -47,6 +47,7 @@ playButton.addEventListener("click", () => {
 
 //DRAW
 function draw() {
+    //OM DE DRAW TE LATEN LOOPEN
     const drawVisual = requestAnimationFrame(draw);
 
     analyser.getByteFrequencyData(dataArray);

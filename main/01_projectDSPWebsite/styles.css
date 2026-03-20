@@ -1,0 +1,117 @@
+body {
+    font-family: "Lato", sans-serif;
+    color: lightgray;
+    margin: 0;
+    background: #353839;
+}
+
+.sidenav {
+    height: 100%;
+    width: 250px;
+    position: fixed;
+    z-index: 1;
+    top: 70px;
+    left: 0;
+    background: linear-gradient(to bottom right, #333, #111);
+    overflow-x: hidden;
+    transition: width 0.5s, box-shadow 0.5s;
+    padding-top: 60px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.5);
+    color: #fff;
+}
+
+/* a --> anchor element*/
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    /*color: black;*/
+    display: block;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.sidenav a i {
+    margin-right: 10px;
+}
+
+.sidenav a:hover {
+    color: #f1f1f1;
+}
+
+.sidenav .submenu {
+    display: none;
+    padding-left: 15px;
+    background-color: #2e2e2e;
+    border-left: 2px solid #555;
+}
+
+.sidenav .submenu a {
+    font-size: 20px;
+}
+
+/* adds the dropdown in about*/
+.submenu-btn:hover + .submenu, .submenu:hover {
+    display: block;
+}
+
+h1 {
+    color: lightgray;
+    text-align: left;
+    margin-left: 0;
+    padding-left: 15%;
+}
+
+.nav li {
+    display: inline;
+    margin: 10px;
+}
+
+
+.nav a{
+    display: inline-block;
+    padding: .2em;
+    color: white;
+    text-decoration: none;
+}
+
+.nav a:hover{
+    background-color: rgba(255,255,255,.3);
+}
+
+#home {
+    display: inline-block;
+    margin-left: 50px;
+    text-align: left;
+}
+.nav ul{
+    display: inline-block;
+    margin-left: 0px;
+    text-align: center;
+}
+
+.nav {
+    text-align: center;
+}
+
+.mainSection {
+    margin-left: 250px;
+    padding-left: 50px;
+}
+
+.container {
+    vertical-align: top;
+    display: inline-block;
+    max-width: 500px;
+    margin: 0 0 0 20%;
+    padding-bottom:212px; /* ugly way to push footer down*/
+    padding-left: 0;
+}
+
+#image{
+    display: inline-block;
+    margin-top: 50px;
+    margin-left: 100px;
+    height: 400px;
+    width: 600px;
+}
+
