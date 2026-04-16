@@ -88,6 +88,14 @@ hr{
     font-size: 1.45em;
 }
 
+.sideNav .submenu .navItem:last-child{
+    margin-bottom: 2em;
+}
+
+/*.sideNav .navItem:last-child{*/
+/*    margin-bottom: 100px;*/
+/*}*/
+
 .sideNav .submenu .navItem{
     font-size: 1.2em;
 }
