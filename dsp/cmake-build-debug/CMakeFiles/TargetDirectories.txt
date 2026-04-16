@@ -15,3 +15,6 @@ C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/convoluteWAV/CMak
 C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/sweepPlot.dir
 C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/edit_cache.dir
 C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot/CMakeFiles/rebuild_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath/CMakeFiles/complexMath.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath/CMakeFiles/edit_cache.dir
+C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath/CMakeFiles/rebuild_cache.dir

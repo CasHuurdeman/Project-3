@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="../../plotly-3.4.0.min.js" charset="utf-8"></script>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="../main.js" async></script>
+    <meta charset="UTF-8">
+    <title>projectDSP</title>
+
+</head>
+<body>
+    <header class="header">
+        <div id="home"><a class="navItem" href="../index.html">HOME</a></div>
+        <div class="nav topNav">
+            <ul>
+                <li><a class="navItem" href="signalen.html">SIGNALEN</a></li>
+                <li><a class="navItem" href="bewerkingen.html">BEWERKINGEN</a></li>
+                <li><a class="navItem" href="systemen.html">SYSTEMEN</a></li>
+            </ul>
+        </div>
+        <div id="wiskunde"><a class="navItem" href="wiskunde.html">WISKUNDE</a></div>
+
+    </header>
+
+    <div class="sideNav">
+        <div class="sideNav-container">
+            <h1><a href="wiskunde.html">Wiskunde</a></h1>
+
+
+            <div class="navObj">
+                <a class="navItem" href="#" onclick="readJSON(0, 'wiskunde.json')">Complexe getallen</a>
+                <button class="dropdown-btn">^</button>
+                <div class="submenu">
+                    <a class="navItem" href="#" onclick="readJSON(1, 'wiskunde.json')">Het getal i</a>
+                    <a class="navItem" href="#" onclick="readJSON(2, 'wiskunde.json')">Het complexe getal</a>
+                    <a class="navItem" href="#" onclick="readJSON(3, 'wiskunde.json')">Vermenigvuldigen en delen</a>
+                    <a class="navItem" href="#" onclick="readJSON(4, 'wiskunde.json')">Het complexe vlak</a>
+                </div>
+            </div>
+
+            <div class="navObj">
+                <a class="navItem submenu-btn" href="#" onclick="readJSON(5, 'wiskunde.json')">Poolcoördinaten</a>
+                <button class="dropdown-btn">^</button>
+                <div class="submenu">
+                    <a class="navItem" href="#" onclick="readJSON(6, 'wiskunde.json')">Arg(z) en Abs(z)</a>
+                    <a class="navItem" href="#" onclick="readJSON(7, 'wiskunde.json')">a + bi naar r*e<sup>i&#966;</sup></a>
+                    <a class="navItem" href="#" onclick="readJSON(8, 'wiskunde.json')">r*e<sup>i&#966;</sup> naar a + bi <br>(de formule van Euler)</a>
+                </div>
+            </div>
+            <div class="navObj">
+                <a class="navItem" href="#" onclick="readJSON(9, 'wiskunde.json')">Complexe sinusoiden</a>
+                <button class="dropdown-btn">^</button>
+                <div class="submenu">
+                    <a class="navItem" href="#" onclick="readJSON(10, 'wiskunde.json')">Wat doet i?</a>
+                    <a class="navItem" href="#" onclick="readJSON(11, 'wiskunde.json')">Wat doet e?</a>
+                    <a class="navItem" href="#" onclick="readJSON(12, 'wiskunde.json')">Wat doet &#966;?</a>
+                    <a class="navItem" href="#" onclick="readJSON(13, 'wiskunde.json')">Wat doet r?</a>
+                    <a class="navItem" href="#" onclick="readJSON(14, 'wiskunde.json')">FAQ</a>
+                    <a class="navItem" href="#" onclick="readJSON(15, 'wiskunde.json')">Met de complexe sinusoide rekenen</a>
+                </div>
+            </div>
+            <div class="navObj"><a class="navItem" href="#" onclick="readJSON(16, 'wiskunde.json')">Overzicht</a></div>
+
+        </div>
+    </div>
+
+    <div class="mainSection">
+        <h1 id="title">Wiskunde</h1>
+        <p id="text" ></p>
+    </div>
+
+
+    <div class="toolSection">
+        <img class="tool" src="../images/sineWave.jpg" width="200">
+    </div>
+
+
+</body>
+
+</html>

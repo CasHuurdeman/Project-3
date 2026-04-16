@@ -1,0 +1,202 @@
+[
+  {
+    "title" : "Complexe getallen",
+    "text" : "Lorem ipsum dolor sit amet,\n\n consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+  },
+  {
+    "title": "Het getal i",
+    "text": "Ooit heb je geleerd dat kwadraten nooit negatief zijn. Als je een negatief getal kwadrateert is de uitkomst, net zoals bij een positief getal, positief. Bijv:\n\n%f\n%f\n\nMaar wat als je nou wel een negatief kwadraat zou willen? Om in die behoefte te voorzien bestaat het getal i (i van imaginair). Het kwadraat van dit getal is -1.\n\n%f\n\n Je zou ook kunnen zeggen dat:\n\n%f\n\nHiermee kun je rekenen zoals met normale getallen:\n\n%f\n%f\n%f\n\nZo kun je ook zeggen:\n\n%f \n%f \n%f\n\nTer verduidelijking: i is geen variabele (zoals x in y = 2x), maar je rekent wel met dit getal alsof het een variabele is.\n",
+    "formula": ["\t x * x = x^(2) ","\t -x * -x = x^(2)", "\ti^(2) = -1", "\ti = sqrt-1", "\tsqrt-36", "\t= sqrt-1 * sqrt36", "\t= 6i     (want sqrt-1 = i)", "\tsqrt-5", "\t= sqrt-1 * sqrt5",  "\t= sqrt5*i"]
+  },
+  {
+    "title": "Het complexe getal",
+    "text": "Een complex getal is een getal dat gedeeltelijk imaginair is. In een complex getal komt dus i voor.\nEen complex getal bestaat uit twee delen: een reëel deel en een imaginair deel (‘Re’ voor reëel en ‘Im’ voor imaginair). Dit reële deel is een ‘normaal’ getal zoals 2, 18.5 of 1/2 bijvoorbeeld. Het imaginaire deel is het gedeelte met een i. Bijvoorbeeld: 6i, sqrt(5)i of 1/2i.\nDit getal noteer je zo:\n\n%f\n\nOm een willekeurig complex getal aan te duiden, gebruikt men vaak de letter z. Men heeft het dan over complex getal z.\nOm het reële gedeelte van dit getal z aan te duiden, gebruikt men ‘Re(z)’. om het imaginaire gedeelte aan te duiden ‘Im(z)’.\nEen voorbeeld van een complex getal is 3+6i. Deze getallen kun je makkelijk optellen en aftrekken van elkaar:\n\n%f\n%f\n\nvermenigvuldigen en delen is iets minder simpel.\n\n!! Let op het verschil tussen een imaginair getal en een complex getal. Een imaginair getal is een getal met i zonder het reële gedeelte: 5i, sqrt3 * i of gewoon i.\nEen complex getal is een getal dat bestaat uit een complex en reëel gedeelte, die delen kunnen natuurlijk 0 zijn, waardoor je alleen een reëel of imaginair getal overhoudt.\n\nEen imaginair getal is een complex getal waarvan het reële deel 0 is\nEen reëel getal is een complex getal waarvan het imaginaire gedeelte 0 is.\n",
+    "formula": ["\ta + bi", "\t(3+6i) + (1+4i) = 4+10i", "\t(3+6i) - (1+4i) = 2+2i"]
+  },
+  {
+    "title": "Vermenigvuldigen en delen",
+    "text": "Complexe getallen vermenigvuldigen is een kwestie van haakjes wegwerken:\n\n%f\n%f\n%f\n%f\n\nJe ziet in dit voorbeeld dat  24*i^(2) = -24; want i^(2) = -1, en -1*24 = -24\n\nOm complexe getallen te delen, introduceren we een nieuwe term: De complex geconjugeerde. Als je een complex getal z hebt dan noteer je de complex geconjugeerde als z(streepje). \nHet complexe getal a+bi heeft als complex geconjugeerde a-bi.\n\nDeze complex geconjugeerde komt van pas bij het delen van complexe getallen:\n\n%f\n%f\n%f\n%f\n%f\n%f\n%f\n\nJe ziet in het voorbeeld dat door het gebruik van de complex geconjugeerde in de noemer, het imaginaire gedeelte wegvalt. Als je een getal vermenigvuldigt met zijn complex geconjugeerde:\n\n%f\n%f\n%f\n",
+    "formula": [
+      "\t(3+6i) * (1+4i)",
+    "\t= 3 + 12i + 6i + 24i^(2)",
+    "\t= 3 + 18i - 24",
+    "\t=  -21 + 18i",
+    "\t(3 + 6i) / (1 + 4i)",
+    "\t= (3 + 6i) / (1+ 4i) * (1 - 4i)/(1 - 4i)",
+    "\t= (3 + 6i)(1 - 4i) / (1 + 4i)(1 - 4i)",
+    "\t= (3 + 6i - 12i -24i^(2)) / (1 - 16i^(2))",
+    "\t= (3 - 6i +24) / (1 + 16)",
+    "\t= (27 - 6i) / (17)",
+    "\t= 27/17 - (6/17)i",
+    "\t(a + bi) * (a - bi)",
+    "\t= a^(2) + abi - abi +b^(2)i^(2)",
+    "\t= a^(2) - b^(2)"
+  ]
+
+  },
+  {
+    "title": "Het complexe vlak",
+    "text": "Een complex getal bestaat uit twee delen, daarom kunnen we deze getallen goed afbeelden op een assenstelsel: het complexe vlak.\n\nDit vlak projecteert op de x-as het reële gedeelte van het complexe getal (Re(z) ) en op de y-as het imaginaire gedeelte (Im(z) ). Het complexe getal a + bi heeft als coördinaten (a,b).\n",
+    "formula": []
+  },
+  {
+    "title": "Poolcoördinaten",
+    "text": "Om een complex getal te noteren bestaan er twee notatievormen. Een hebben we al gehad: a + bi, dit worden cartesische coördinaten genoemd (complexe getallen zijn namelijk gewoon coördinaten op het complexe vlak).\nDe tweede notatievorm is de poolcoördinaat.Deze notatie heeft de vorm  r*e^(iϕ). Hier komen we later op terug.\nDeze notaties zijn overigens niet exclusief voor complexe getallen. ‘Normale’ coördinaten kun je ook op deze twee manieren uitdrukken, maar dat is voor DSP niet relevant.\n",
+    "formula": []
+  },
+  {
+    "title": "Arg(z) en Abs(z)",
+    "text": "Als je naar een getal a + bi op het complexe vlak kijkt, zie je dat vaak vanuit de oorsprong een pijl getrokken wordt naar dit getal. Dit noem je een vector. Voor nu is deze term niet belangrijk, maar de eigenschappen hiervan komen van pas bij het inspecteren van systemen. Ook zijn deze belangrijk voor de poolnotatie. \n\nEr zijn twee belangrijke eigenschappen van deze vector: de lengte en de hoek.\nDe lengte ‘r’  van deze vector bereken je met de formule van Pythagoras. Een getal 3 + 4i heeft als lengte:\n\n%f\n\nDe lengte van een complex getal noem je ook wel de absolute waarde. De absolute waarde (of lengte) van complex getal z noteer je zo:  |z| (of abs(z) ).\n\nDe hoek ‘ϕ’ van de vector bereken je door middel van de arctangens. Deze wordt vaak genoteerd als atan() of tan^(-1)().\nDe hoek van a + bi (in radialen) bereken je zo:\n\n%f\n\n Er zit echter een addertje onder het gras bij het gebruik van de atan() functie:\n -2/-2 geeft dezelfde uitkomst als 2/2, terwijl de arctangens verschilt. Als de a negatief is, dan tel je bij de uitkomst PI op.\nDus de hoek van -2 -2i:\n\n\t%f\n\t%f\n\nDe hoek van 2 + 2i:\n\t\n\t%f\n\t%f\n\nHet argument (de hoek ten opzichte van de positieve x-as) van complex getal z noteer je als arg(z).\t",
+    "formula": [
+    "\tr = sqrt(3^(2) +  4^(2)) = sqrt25 = 5",
+    "\tatan(b / a)",
+    "\tatan(-2 / -2) + PI",
+    "\t= atan(1) + PI",
+    "\tatan(2/2)",
+    "\t= atan(1)"
+  ]
+
+  },
+  {
+    "title": "a + bi naar r*e^(iϕ)",
+    "text": "Om van cartesische coördinaten naar poolcoördinaten te gaan, gebruiken we de twee eigenschappen waarin we het afgelopen paragraaf hadden. De lengte en de hoek.\nDe poolnotatie is\n\n\t%f\n\nwaarbij\n\n\t%f\n\n\t%f\n\n",
+    "formula": [
+    "\tz = r*e^(i*ϕ)",
+    "\tr = |z|",
+    "\tϕ = arg(z)"
+  ]
+
+  },
+  {
+    "title": "r*e^(iϕ) naar a + bi \n(de formule van Euler)",
+    "text": "Om van poolcoördinaten naar cartesische coördinaten te gaan gebruiken we de formule van Euler:\n\n\t%f\n\nDit wil zeggen dat:\n\n\t%f\n\t%f\n\t%f\n\t%f\n",
+    "formula": [
+    "\te^(i*ϕ) = cos(ϕ) + i*sin(ϕ)",
+    "\t2 * e^(i*2PI)",
+    "\t= 2 * (cos(2PI) + i * sin(2PI))",
+    "\t= 2 * (1 + i * 0)",
+    "\t= 2"
+  ]
+
+  },
+  {
+    "title": "Complexe sinusoiden",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Wat doet i?",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Wat doet e?",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Wat doet &#966;?",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Wat doet r?",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "FAQ",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Met de complexe sinusoide rekenen",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "Overzicht",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  },
+  {
+    "title": "",
+    "text": "",
+    "formula": []
+  }
+]

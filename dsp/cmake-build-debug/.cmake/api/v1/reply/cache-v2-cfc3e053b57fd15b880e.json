@@ -759,7 +759,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "6"
+			"value" : "7"
 		},
 		{
 			"name" : "CMAKE_PLATFORM_INFO_INITIALIZED",
@@ -1244,6 +1244,42 @@
 			],
 			"type" : "STATIC",
 			"value" : "C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/FFT"
+		},
+		{
+			"name" : "complexMath_BINARY_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath"
+		},
+		{
+			"name" : "complexMath_IS_TOP_LEVEL",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "OFF"
+		},
+		{
+			"name" : "complexMath_SOURCE_DIR",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "Value Computed by CMake"
+				}
+			],
+			"type" : "STATIC",
+			"value" : "C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/complexMath"
 		},
 		{
 			"name" : "convoluteWAV_BINARY_DIR",

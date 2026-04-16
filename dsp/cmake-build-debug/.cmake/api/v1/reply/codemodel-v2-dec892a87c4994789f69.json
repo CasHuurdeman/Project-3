@@ -12,7 +12,8 @@
 						2,
 						3,
 						4,
-						5
+						5,
+						6
 					],
 					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
 					"minimumCMakeVersion" : 
@@ -49,7 +50,7 @@
 					"source" : "library",
 					"targetIndexes" : 
 					[
-						2
+						3
 					]
 				},
 				{
@@ -64,7 +65,7 @@
 					"source" : "plot",
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -79,7 +80,7 @@
 					"source" : "convoluteWAV",
 					"targetIndexes" : 
 					[
-						1
+						2
 					]
 				},
 				{
@@ -94,7 +95,22 @@
 					"source" : "sweepPlot",
 					"targetIndexes" : 
 					[
-						4
+						5
+					]
+				},
+				{
+					"build" : "complexMath",
+					"jsonFile" : "directory-complexMath-Debug-5a3c7b1331600b862e4a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "complexMath",
+					"targetIndexes" : 
+					[
+						1
 					]
 				}
 			],
@@ -107,7 +123,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					],
 					"directoryIndexes" : 
 					[
@@ -117,7 +134,7 @@
 					"name" : "dsp",
 					"targetIndexes" : 
 					[
-						2
+						3
 					]
 				},
 				{
@@ -141,7 +158,7 @@
 					"parentIndex" : 0,
 					"targetIndexes" : 
 					[
-						3
+						4
 					]
 				},
 				{
@@ -153,7 +170,7 @@
 					"parentIndex" : 0,
 					"targetIndexes" : 
 					[
-						1
+						2
 					]
 				},
 				{
@@ -165,7 +182,19 @@
 					"parentIndex" : 0,
 					"targetIndexes" : 
 					[
-						4
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						6
+					],
+					"name" : "complexMath",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
 					]
 				}
 			],
@@ -177,6 +206,13 @@
 					"jsonFile" : "target-FFT-Debug-8345b6e737797f647fca.json",
 					"name" : "FFT",
 					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "complexMath::@ce64932233086ccab8af",
+					"jsonFile" : "target-complexMath-Debug-60f62c86107d42ef1074.json",
+					"name" : "complexMath",
+					"projectIndex" : 5
 				},
 				{
 					"directoryIndex" : 4,

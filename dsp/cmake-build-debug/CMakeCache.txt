@@ -242,6 +242,15 @@ FFT_IS_TOP_LEVEL:STATIC=OFF
 FFT_SOURCE_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/FFT
 
 //Value Computed by CMake
+complexMath_BINARY_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath
+
+//Value Computed by CMake
+complexMath_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+complexMath_SOURCE_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/complexMath
+
+//Value Computed by CMake
 convoluteWAV_BINARY_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/convoluteWAV
 
 //Value Computed by CMake
@@ -368,7 +377,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MT
 CMAKE_MT-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=6
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=7
 //Platform information initialized
 CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
 //noop for ranlib

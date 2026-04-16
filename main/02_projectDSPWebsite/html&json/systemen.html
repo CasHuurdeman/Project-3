@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="../../plotly-3.4.0.min.js" charset="utf-8"></script>
+    <link rel="stylesheet" href="../styles.css" />
+    <script src="../main.js" async></script>
+    <meta charset="UTF-8">
+    <title>projectDSP</title>
+
+</head>
+<body>
+    <header class="header">
+        <div id="home"><a class="navItem" href="../index.html">HOME</a></div>
+        <div class="nav topNav">
+            <ul>
+                <li><a class="navItem" href="signalen.html">SIGNALEN</a></li>
+                <li><a class="navItem" href="bewerkingen.html">BEWERKINGEN</a></li>
+                <li><a class="navItem" href="systemen.html">SYSTEMEN</a></li>
+            </ul>
+        </div>
+        <div id="wiskunde"><a class="navItem" href="wiskunde.html">WISKUNDE</a></div>
+
+    </header>
+
+    <div class="sideNav">
+        <h1><a href="systemen.html">Systemen</a></h1>
+
+        <div class="navObj"><a class="navItem" href="#" onclick="readJSON(0, 'systemen.json')">Gain</a></div>
+        <div class="navObj"><a class="navItem submenu-btn" href="#" onclick="readJSON(1, 'systemen.json')">Filters</a></div>
+        <div class="navObj"><a class="navItem" href="#" onclick="readJSON(2, 'systemen.json')">Compressors</a></div>
+        <div class="navObj"><a class="navItem" href="#" onclick="readJSON(3, 'systemen.json')">Reverb</a></div>
+    </div>
+
+    <div class="mainSection">
+        <h1 id="title">Systemen</h1>
+        <p id="text" ></p>
+    </div>
+
+
+    <div class="toolSection">
+        <img class="tool" src="../images/sineWave.jpg" width="200">
+        <div class="tool" id="tester" style="width:600px;height:250px;"></div>
+    </div>
+
+
+</body>
+
+<script>
+    TESTER = document.getElementById('tester');
+
+    var x = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        y = [1, 2, 4, 8, 16, 12/11, 3, -5, -10, -8],
+        // create a zero-filled array
+        zeros = new Array(x.length).fill(0);
+
+    Plotly.newPlot( TESTER, [
+        {
+            x: x,
+            y: y,
+            type: 'scatter',
+            marker: {
+                symbol: 'circle',
+                size: 15
+            },
+            line: {width: 0},
+            hoverinfo: 'x+text', // The default configuration would print "16 +0/-16"...
+            // hovertext: y.map(Plotly.d3.format('.2 ')), // ... so we redefine the text
+            error_y: {
+                type: 'data',
+                symmetric: false,
+                array: zeros, // use zero-filled array
+                arrayminus: y, // re-use y values
+                width: 0 // hide cross-bars at end of error bars
+            }
+        }], {
+        margin: { t: 0 } } );
+    /* Current Plotly.js version */
+    // console.log( Plotly.BUILD );
+</script>
+
+</html>
