@@ -2,6 +2,7 @@
 // Created by Dean on 27/02/2024.
 //
 #pragma once
+#include <vector>
 
 class PieterFilter {
 public:

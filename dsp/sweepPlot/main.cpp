@@ -13,9 +13,9 @@ int main() {
 
   Sine osc{0};
   osc.prepare(samplerate);
-  PieterFilter filter;
+  // PieterFilter filter;
   // filter.setCoefficient(0.5f);
-  LPF lpf;
+  LPF filter;
 
 
   const std::string sourcePath = SOURCE_DIR;

@@ -9,11 +9,11 @@
 using std::complex;
 int main()
 {
-  const int fftSize = 8;
-  std::array<double, fftSize> X{1,0,0,0,0,0,0,0};
-  std::array<double, fftSize> Y{0.5,0.5,0,0,0,0,0,0}; //when this is a pulse, nothing happens
+  const int fftSize = 16;
+  std::array<double, fftSize> X{1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0};
+  std::array<double, fftSize> Y{0.5,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0}; //when this is a pulse, nothing happens
 
-  std::array<double, fftSize> Z{0,0,0,0,0,0,0,0};
+  std::array<double, fftSize> Z{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0};
 
 
   realfft_packed(&X[0], fftSize);

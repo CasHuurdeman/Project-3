@@ -14,24 +14,6 @@
 # EXTERNAL cache entries
 ########################
 
-//Value Computed by CMake
-07_FFT_BINARY_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/FFT
-
-//Value Computed by CMake
-07_FFT_IS_TOP_LEVEL:STATIC=OFF
-
-//Value Computed by CMake
-07_FFT_SOURCE_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/FFT
-
-//Value Computed by CMake
-07_pyhtonPlotter2.0_BINARY_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/sweepPlot
-
-//Value Computed by CMake
-07_pyhtonPlotter2.0_IS_TOP_LEVEL:STATIC=OFF
-
-//Value Computed by CMake
-07_pyhtonPlotter2.0_SOURCE_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/sweepPlot
-
 //Path to a program.
 CMAKE_AR:FILEPATH=C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.42.34433/bin/Hostx64/x64/lib.exe
 
@@ -240,6 +222,12 @@ FFT_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
 FFT_SOURCE_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/FFT
+
+//No help, variable specified on the command line.
+Python3_EXECUTABLE:UNINITIALIZED=C:/Users/cashu/Documents/HKU/Jaar2/CSD2/.venv/Scripts/python.exe
+
+//No help, variable specified on the command line.
+Python_EXECUTABLE:UNINITIALIZED=C:/Users/cashu/Documents/HKU/Jaar2/CSD2/.venv/Scripts/python.exe
 
 //Value Computed by CMake
 complexMath_BINARY_DIR:STATIC=C:/Users/cashu/Documents/HKU/Jaar3/Proj3/dsp/cmake-build-debug/complexMath

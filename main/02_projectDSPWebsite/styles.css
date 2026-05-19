@@ -92,9 +92,9 @@ hr{
     margin-bottom: 2em;
 }
 
-/*.sideNav .navItem:last-child{*/
-/*    margin-bottom: 100px;*/
-/*}*/
+.sideNav .navObj:last-child{
+    margin-bottom: 100px;
+}
 
 .sideNav .submenu .navItem{
     font-size: 1.2em;
