@@ -39,6 +39,7 @@ async function readJSON(index, file)
     text = text.replaceAll("ϕ", "&#966");
     text = text.replaceAll("PI", "&#960;")
     text = setSupertext(text);
+    text = setSubtext(text);
 
 //Put the strings into the HTML containers
     document.getElementById("title").innerHTML = title;
@@ -53,15 +54,50 @@ function setCharAt(str,index,chr) {
     return str.substring(0,index) + chr + str.substring(index+1);
 }
 
-//TODO - doesnt work with () in the exponent
+// function setSupertext(text){
+//     while(text.indexOf("^(") >= 0){
+//         let index = text.indexOf("^(");
+//
+//         while(text.at(index) !== ")"){index++;}
+//         text = setCharAt(text, index, "</sup>")
+//
+//         text = text.replace("^(", "<sup>");
+//     }
+//     return text;
+// }
+//TODO - Cant make anything of this, but it works
 function setSupertext(text){
     while(text.indexOf("^(") >= 0){
-        let index = text.indexOf("^(");
+        let index = text.indexOf("^(") + 1;
+        let numBrackets = 0
 
-        while(text.at(index) !== ")"){index++;}
+        while(numBrackets >= 0){
+            numBrackets--;
+            index++;
+            while(text.at(index) !== ")"){
+                if(text.at(index) === "("){
+                    numBrackets++;
+                }
+                index++;
+            }
+        }
+
         text = setCharAt(text, index, "</sup>")
 
         text = text.replace("^(", "<sup>");
+
+    }
+    return text;
+}
+
+function setSubtext(text){
+    while(text.indexOf("`(") >= 0){
+        let index = text.indexOf("`(");
+
+        while(text.at(index) !== ")"){index++;}
+        text = setCharAt(text, index, "</sub>")
+
+        text = text.replace("`(", "<sub>");
     }
     return text;
 }

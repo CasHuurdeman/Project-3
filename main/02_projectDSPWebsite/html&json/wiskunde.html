@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <script src="../../plotly-3.4.0.min.js" charset="utf-8"></script>
+
+
     <link rel="stylesheet" href="../styles.css" />
     <script src="../main.js" async></script>
     <meta charset="UTF-8">
@@ -55,7 +57,7 @@
                     <a class="navItem" href="#" onclick="readJSON(11, 'wiskunde.json')">Wat doet e?</a>
                     <a class="navItem" href="#" onclick="readJSON(12, 'wiskunde.json')">Wat doet &#966;?</a>
                     <a class="navItem" href="#" onclick="readJSON(13, 'wiskunde.json')">Wat doet r?</a>
-                    <a class="navItem" href="#" onclick="readJSON(14, 'wiskunde.json')">FAQ</a>
+                    <a class="navItem" href="#" onclick="readJSON(14, 'wiskunde.json')">De puntjes op de i</a>
                     <a class="navItem" href="#" onclick="readJSON(15, 'wiskunde.json')">Met de complexe sinusoide rekenen</a>
                 </div>
             </div>
@@ -71,10 +73,62 @@
 
 
     <div class="toolSection">
-        <img class="tool" src="../images/sineWave.jpg" width="200">
+        <div id="argand"></div>
+<!--        <input type="range" id="n" name="n" min="1" max="100">-->
+<!--        <br>-->
+<!--        <label for="n">Presets</label>-->
+
+
+        <div class="calculator">
+            <input type="text" id="display" class="display" disabled>
+            <div class="buttons">
+                <button class="button clear" onclick="clearDisplay()">C</button>
+                <button class="button special" onclick="append('e')">e</button>
+                <button class="button special" onclick="append('i')">i</button>
+                <button class="button special" onclick="append('&phi;')">&phi;</button>
+                <button class="button special" onclick="append('pi')">&pi;</button>
+
+
+                <button class="button" onclick="append('7')">7</button>
+                <button class="button" onclick="append('8')">8</button>
+                <button class="button" onclick="append('9')">9</button>
+
+                <button class="button operator" onclick="append('*')">*</button>
+                <button class="button operator" onclick="append('/')">/</button>
+
+
+                <button class="button" onclick="append('4')">4</button>
+                <button class="button" onclick="append('5')">5</button>
+                <button class="button" onclick="append('6')">6</button>
+
+                <button class="button operator" onclick="append('+')">+</button>
+                <button class="button operator" onclick="append('-')">-</button>
+
+
+                <button class="button" onclick="append('1')">1</button>
+                <button class="button" onclick="append('2')">2</button>
+                <button class="button" onclick="append('3')">3</button>
+
+                <button class="button operator" onclick="append('^')">^</button>
+                <button class="button operator" onclick="append('sqrt')">&radic;</button>
+
+
+                <button class="button decimal" onclick="append('.')">.</button>
+                <button class="button" onclick="append('0')">0</button>
+
+                <button class="button equal" onclick="plot()">enter</button>
+                <button class="button operator" onclick="append('(')">(</button>
+                <button class="button operator" onclick="append(')')">)</button>
+
+            </div>
+        </div>
+
     </div>
 
 
-</body>
 
+</body>
+    <script src="https://unpkg.com/function-plot@1.22.2/dist/function-plot.js"></script>
+    <script src="sketch.js" async></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
 </html>

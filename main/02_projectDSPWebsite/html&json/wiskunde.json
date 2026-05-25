@@ -16,6 +16,11 @@
   {
     "title": "Vermenigvuldigen en delen",
     "text": "Complexe getallen vermenigvuldigen is een kwestie van haakjes wegwerken:\n\n%f\n%f\n%f\n%f\n\nJe ziet in dit voorbeeld dat  24*i^(2) = -24; want i^(2) = -1, en -1*24 = -24\n\nOm complexe getallen te delen, introduceren we een nieuwe term: De complex geconjugeerde. Als je een complex getal z hebt dan noteer je de complex geconjugeerde als z(streepje). \nHet complexe getal a+bi heeft als complex geconjugeerde a-bi.\n\nDeze complex geconjugeerde komt van pas bij het delen van complexe getallen:\n\n%f\n%f\n%f\n%f\n%f\n%f\n%f\n\nJe ziet in het voorbeeld dat door het gebruik van de complex geconjugeerde in de noemer, het imaginaire gedeelte wegvalt. Als je een getal vermenigvuldigt met zijn complex geconjugeerde:\n\n%f\n%f\n%f\n",
+    "visualisation": [
+      ["vis1",
+      "lib",
+      "presets"]
+    ],
     "formula": [
       "\t(3+6i) * (1+4i)",
     "\t= 3 + 12i + 6i + 24i^(2)",
@@ -86,28 +91,56 @@
   },
   {
     "title": "Wat doet i?",
-    "text": "",
-    "formula": []
+    "text": "Een belangrijke eigenschap van i is dat een vermenigvuldiging met dit getal zorgt voor een draaiing van 90° (of 1/2PI radialen).\nBijvoorbeeld:\n\n%p\n%f\n\nAls je z`(1) vermenigvuldigt met i, dan draait het getal een kwart cirkel tegen de klok in.\n\n%p\n%f\n\nAls je de opnieuw met i vermenigvuldigt, zul je zien dat het punt weer 90° draait. Het z`(1) is nu in totaal 180° gedraaid.\n\n%p\n%f\n%f\n%f\n%f\n\nVermenigvuldigen met het getal i zorgt dus voor een 90° rotatie. Houdt dit even in je achterhoofd.\n",
+    "formula": [
+      "\tz`(1) = 0.5",
+    "\tz`(2) = 0.5 * i",
+    "\tz`(3) = 0.5i * i",
+    "\t= 0.5 * i^(2)",
+    "\t= 0.5 * -1",
+    "\t= -0.5"
+    ]
+
   },
   {
     "title": "Wat doet e?",
-    "text": "",
-    "formula": []
+    "text": "Het getal e heeft ook een belangrijke eigenschap: \n\n%f\n\nDe afgeleide van een functie is tevens de richtingscoëfficiënt. Dit betekent dat de afgeleide toont welke richting de functie op gaat. \n\n%p\n\nAls we nu in de formule e^(ax), a = i nemen en hiervan de richtingscoëfficiënt berekenen, begint duidelijk te worden wat er zo speciaal is aan de combinatie van e en i.\n\n%f\n\nNu komen we terug op een belangrijke eigenschap van i: \n\nBij een vermenigvuldiging met i, wordt het getal (of de functie) 90° geroteerd.\n\nWe zien dus dat voor e^(i*x) de richtingscoëfficiënt altijd loodrecht op de functie staat.\n\nDit is heel belangrijk, want als we van punt A = e^(i*0) (dus 1) de richtingscoëfficiënt tekenen, om te zien waar de functie heen gaat: \n\n%p\n\nEn vervolgens een stap ter grootte van een willekeurig getal  ‘y’ in deze richting nemen, krijgen we een nieuw punt: B. \n\n%p\n\nAls we vanuit punt B ditzelfde herhalen, dus: in de richting van de richtingscoëfficiënt weer dezelfde stap ‘y’ nemen en hier een punt tekenen: \n\n%p\n\nEn dit vervolgens een aantal keer herhalen, dan zien we dat we uiteindelijk terug bij punt A aankomen. \n\n%p\n\nAls je nu de stap ‘y’ steeds kleiner maakt, totdat deze oneindig klein is, zul je zien dat de veelhoek steeds meer hoeken zal krijgen totdat het uiteindelijk (als y oneindig klein is) een cirkel wordt. \n\n%p\n\n\nZo zien we dus dat e^(ix) een cirkelbeweging (de eenheidscirkel) omschrijft.\nVoor de volgende paragraaf gebruiken we ‘ϕ’ in plaats van ‘x’. Dit is gebruikelijk in deze formule, maar voor de uitleg was ‘x’ als variabele duidelijker.\n",
+    "formula": [
+      "\tDe afgeleide van e^(ax) = a * e^(ax).",
+    "\td/dx e^(ix) = i*e^(ix)"
+    ]
   },
   {
     "title": "Wat doet &#966;?",
-    "text": "",
-    "formula": []
+    "text": "In de formule e^(iϕ) is de variabele ‘ϕ’ de hoek uitgedrukt in radialen (een cirkel heeft 2PI radialen: 360° = 2PI radialen).\n\nEen aantal voorbeelden laten zien wat er gebeurt als we ϕ gaan invullen:\ne^(iPI) beschrijft het punt op de helft van de cirkel (de helft vanuit het punt 1). Dit punt is -1. \n\n%p\n%f\n\nDie formule heb je misschien eerder gezien. Dit is Eulers identiteit, een speciaal geval van e^(iϕ).\n\nEen tweede voorbeeld:\n%p\ne^(i*1/2PI) = i, want als 2PI 360° is, dan is 1/2PI 90°\n\nAls ϕ niet een getal is waarvan je makkelijk kunt beredeneren waar die op het complexe vlak ligt, kun je altijd nog de formule van Euler gebruiken:\n\n%f\n",
+    "formula": [
+      "\te^(iPI) =-1",
+    "\te^(iϕ) = cos(ϕ) +i*sin(ϕ)"
+   ]
+
   },
   {
     "title": "Wat doet r?",
-    "text": "",
-    "formula": []
+    "text": "De ‘r’ bepaalt hoe groot de cirkel is (de straal). ‘r’ maakt de uitkomst van e^(iϕ) groter of kleiner. Bijvoorbeeld:\n\n%f\n\n%f\n\nDit is niet veel anders dan wanneer je r * 2 neemt. Het enige dat ‘r’ doet, is het getal groter of kleiner maken (dus verder van de oorsprong, of dichterbij).\n\nAangezien als r = 1, dan ligt r * e^(iϕ) op de eenheidscirkel. Als r kleiner of groter is, dan gaat r * e^(iϕ) van de eenheidscirkel weg.\n",
+    "formula": [
+      "\t5 * e^(iPI) = 5 * -1 = -5",
+   "\t5* e^(i * 1/2PI) = 5 * i = 5i"
+    ]
+
   },
   {
-    "title": "FAQ",
-    "text": "",
-    "formula": []
+    "title": "De puntjes op de i",
+    "text": "Er zijn mogelijk een aantal vragen nog onbeantwoord:\n\nWat gebeurt er als je ‘i’ weghaalt uit e^(iϕ)?\n\nDan verlies je de draaiende eigenschap. De richtingscoëfficiënt van de functie staat namelijk niet meer loodrecht op de functie. Je krijgt nu een normale exponentiële functie. Deze is niet voor te stellen op het complexe vlak.\n\n\nWat gebeurt er als je in de plaats van ‘e’ een ander getal neemt?\n\nNeem bijvoorbeeld 2^(iϕ).\n\nOm dit te laten zien nemen we een aantal rekenregels voor machten erbij:\n\n%f\n\nhieruit volgt:\n\n%f\n\nen ook:\n\n%f\n\n%f\n\n%f\n\nDit wil zeggen dat we het getal 2 ook op deze manier kunnen noteren:\n\n%f\n\nhieruit volgt:\n\n%f\n\nWe zien dus dat een ander grondtal dan ‘e’ resulteert in een vermenigvuldigingsfactor voor ϕ.\n",
+    "formula": [
+      "\t^(2)log(4) = 2, want 2^(2) = 4",
+    "\t2^(`(2)log(4)) = 4",
+    "\t2^(`(2)log(8)) = 8",
+    "\tdus x = a^(`(a)log(x))",
+    "\tdus x = e^(ln(x))",
+    "\t2 = e^(ln(2))",
+    "\t2^(iϕ) = (e^(ln(2)))^(iϕ) = e^(ln(2)*iϕ)"
+  ]
+
   },
   {
     "title": "Met de complexe sinusoide rekenen",
