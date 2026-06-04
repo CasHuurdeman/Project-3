@@ -3,12 +3,10 @@
 10	2741	7945084936839081	library/CMakeFiles/myLibrary.dir/writeToWAV.cpp.obj	461e80f304dac560
 1492	1863	7945997403855268	library/myLibrary.lib	348be05c592e7bb
 1716	2194	7945117168949776	convoluteWAV/convoluteWAV.exe	649b817ef5c84b24
-5	1262	7947549071791625	FFT/CMakeFiles/FFT.dir/main.cpp.obj	e88ffafd7d090d72
+19	2358	8005410707355969	FFT/CMakeFiles/FFT.dir/main.cpp.obj	e88ffafd7d090d72
 27	1715	7945117152053852	convoluteWAV/CMakeFiles/convoluteWAV.dir/main.cpp.obj	4eaac309b3a19573
 12	1491	7945997389047580	library/CMakeFiles/myLibrary.dir/sine.cpp.obj	ea6d6c909864184
-1263	1510	7947549084363217	FFT/FFT.exe	3c915bc4b5ac3259
+2360	3001	8005410730767269	FFT/FFT.exe	3c915bc4b5ac3259
 16	1461	7969146378173431	complexMath/CMakeFiles/complexMath.dir/main.cpp.obj	a492ad51bc102aaa
 1462	1942	7969146392631262	complexMath/complexMath.exe	a46a71f809a83f89
 31	3257	8005408426476011	sweepPlot/CMakeFiles/sweepPlot.dir/main.cpp.obj	c6e3e52dbea81b80
-19	2358	8005410707355969	FFT/CMakeFiles/FFT.dir/main.cpp.obj	e88ffafd7d090d72
-2360	3001	8005410730767269	FFT/FFT.exe	3c915bc4b5ac3259

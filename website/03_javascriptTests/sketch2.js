@@ -1,52 +1,44 @@
-let eq, soundFile
-let eqBandIndex = 0;
-let eqBandNames = ['lows', 'mids', 'highs'];
-
-function preload() {
-    soundFormats('mp3', 'ogg');
-    soundFile = loadSound('sound');
+function preload(){
+    sound = loadSound('sound.mp3');
 }
 
-function setup() {
-    let cnv = createCanvas(100, 100);
-    cnv.mousePressed(toggleSound);
-
-    eq = new p5.EQ(eqBandNames.length);
-    soundFile.disconnect();
-    eq.process(soundFile);
+function setup(){
+    let cnv = createCanvas(100,100);
+    cnv.mouseClicked(togglePlay);
+    fft = new p5.FFT();
+    sound.amp(0.2);
 }
 
-function draw() {
-    background(30);
+function draw(){
+    background(220);
+
+    let spectrum = fft.analyze();
     noStroke();
-    fill(255);
-    textAlign(CENTER);
-    text('filtering ', 50, 25);
-
-    fill(255, 40, 255);
-    textSize(26);
-    text(eqBandNames[eqBandIndex], 50, 55);
-
-    fill(255);
-    textSize(9);
-
-    if (!soundFile.isPlaying()) {
-        text('tap to play', 50, 80);
-    } else {
-        text('tap to filter next band', 50, 80)
+    fill(255, 0, 255);
+    for (let i = 0; i< spectrum.length; i++){
+        let x = map(i, 0, spectrum.length, 0, width);
+        let h = -height + map(spectrum[i], 0, 255, height, 0);
+        rect(x, height, width / spectrum.length, h )
     }
+
+    let waveform = fft.waveform();
+    noFill();
+    beginShape();
+    stroke(20);
+    for (let i = 0; i < waveform.length; i++){
+        let x = map(i, 0, waveform.length, 0, width);
+        let y = map( waveform[i], -1, 1, 0, height);
+        vertex(x,y);
+    }
+    endShape();
+
+    text('tap to play', 20, 20);
 }
 
-function toggleSound() {
-    if (!soundFile.isPlaying()) {
-        soundFile.play();
+function togglePlay() {
+    if (sound.isPlaying()) {
+        sound.pause();
     } else {
-        eqBandIndex = (eqBandIndex + 1) % eq.bands.length;
+        sound.loop();
     }
-
-    for (let i = 0; i < eq.bands.length; i++) {
-        eq.bands[i].gain(0);
-    }
-    // filter the band we want to filter
-    eq.bands[eqBandIndex].gain(-40);
 }

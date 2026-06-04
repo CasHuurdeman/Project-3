@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <title>DSPMultiTool</title>
 
-    <script src="sketch.js" async></script>
-    <style> canvas{ border: 1px solid black;} #canvas1{width: 450px; height: 300px;}</style>
+    <style> canvas{ border: 1px solid black;} #canvas1{width: 450px; height: 300px;} #canvas2{width: 450px; height: 300px;}</style>
 </head>
 <body>
 <!--    making canvas 10x bigger, to scale it down later. this will give nicer edges-->
@@ -15,6 +14,12 @@
     <textarea cols="25" rows="1" placeholder="bijv. [0, 0, 0.5, 1, 1]" id="impulseArray"></textarea>
     <button type="button" id="submitButton">Submit</button>
 
+    <br>
+    <br>
+    <br>
+    <canvas id="canvas2" width="4500" height="3000"></canvas>
 
 </body>
+    <script src="sketch.js" type="module" async></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
 </html>

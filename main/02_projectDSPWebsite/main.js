@@ -69,7 +69,7 @@ function setCharAt(str,index,chr) {
 function setSupertext(text){
     while(text.indexOf("^(") >= 0){
         let index = text.indexOf("^(") + 1;
-        let numBrackets = 0
+        let numBrackets = 0;
 
         while(numBrackets >= 0){
             numBrackets--;
@@ -82,7 +82,7 @@ function setSupertext(text){
             }
         }
 
-        text = setCharAt(text, index, "</sup>")
+        text = setCharAt(text, index, "</sup>");
 
         text = text.replace("^(", "<sup>");
 
@@ -107,13 +107,13 @@ function setSubtext(text){
 //TODO - begrijp dit
 
 /* Loop through all dropdown buttons to toggle between hiding and showing its dropdown content - This allows the user to have multiple dropdowns without any conflict */
-var dropdown = document.getElementsByClassName("dropdown-btn");
-var i;
+let dropdown = document.getElementsByClassName("dropdown-btn");
+let i;
 
 for (i = 0; i < dropdown.length; i++) {
     dropdown[i].addEventListener("click", function() {
         this.classList.toggle("active");
-        var dropdownContent = this.nextElementSibling;
+        let dropdownContent = this.nextElementSibling;
         if (dropdownContent.style.display === "block") {
             dropdownContent.style.display = "none";
         } else {

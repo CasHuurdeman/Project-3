@@ -12,64 +12,65 @@
 
 </head>
 <body>
-    <div>
-        <input type="range" id="n" name="n" min="-100" max="100">
-        <br>
-        <label for="n">N</label>
-        <br>
-        <input type="text" id="coords" name="coords">
-        <br>
-        <label for="coords">Carthesische coordinaten</label>
-    </div>
+<!--    <div>-->
+<!--        <input type="range" id="n" name="n" min="-100" max="100">-->
+<!--        <br>-->
+<!--        <label for="n">N</label>-->
+<!--        <br>-->
+<!--        <input type="text" id="coords" name="coords">-->
+<!--        <br>-->
+<!--        <label for="coords">Carthesische coordinaten</label>-->
+<!--    </div>-->
 
     <div id="polar-circle"></div>
 
-test
-    <div class="calculator">
-        <input type="text" id="display" class="display" disabled>
-        <div class="buttons">
-            <button class="button clear" onclick="clearDisplay()">C</button>
-            <button class="button special" onclick="append('x')">x</button>
-            <button class="button special" onclick="append('e')">e</button>
-            <button class="button special" onclick="append('i')">i</button>
-            <button class="button special" onclick="append('pi')">&pi;</button>
+<!--test-->
+<!--    <div class="calculator">-->
+<!--        <input type="text" id="display" class="display" disabled>-->
+<!--        <div class="buttons">-->
+<!--            <button class="button clear" onclick="clearDisplay()">C</button>-->
+<!--            <button class="button special" onclick="append('x')">x</button>-->
+<!--            <button class="button special" onclick="append('e')">e</button>-->
+<!--            <button class="button special" onclick="append('i')">i</button>-->
+<!--            <button class="button special" onclick="append('pi')">&pi;</button>-->
 
 
-            <button class="button" onclick="append('7')">7</button>
-            <button class="button" onclick="append('8')">8</button>
-            <button class="button" onclick="append('9')">9</button>
+<!--            <button class="button" onclick="append('7')">7</button>-->
+<!--            <button class="button" onclick="append('8')">8</button>-->
+<!--            <button class="button" onclick="append('9')">9</button>-->
 
-            <button class="button operator" onclick="append('*')">*</button>
-            <button class="button operator" onclick="append('/')">/</button>
-
-
-            <button class="button" onclick="append('4')">4</button>
-            <button class="button" onclick="append('5')">5</button>
-            <button class="button" onclick="append('6')">6</button>
-
-            <button class="button operator" onclick="append('+')">+</button>
-            <button class="button operator" onclick="append('-')">-</button>
+<!--            <button class="button operator" onclick="append('*')">*</button>-->
+<!--            <button class="button operator" onclick="append('/')">/</button>-->
 
 
-            <button class="button" onclick="append('1')">1</button>
-            <button class="button" onclick="append('2')">2</button>
-            <button class="button" onclick="append('3')">3</button>
+<!--            <button class="button" onclick="append('4')">4</button>-->
+<!--            <button class="button" onclick="append('5')">5</button>-->
+<!--            <button class="button" onclick="append('6')">6</button>-->
 
-            <button class="button operator" onclick="append('^')">^</button>
-            <button class="button operator" onclick="append('sqrt')">&radic;</button>
+<!--            <button class="button operator" onclick="append('+')">+</button>-->
+<!--            <button class="button operator" onclick="append('-')">-</button>-->
 
 
-            <button class="button decimal" onclick="append('.')">.</button>
-            <button class="button" onclick="append('0')">0</button>
+<!--            <button class="button" onclick="append('1')">1</button>-->
+<!--            <button class="button" onclick="append('2')">2</button>-->
+<!--            <button class="button" onclick="append('3')">3</button>-->
 
-            <button class="button equal" onclick="calculate()">enter</button>
-            <button class="button operator" onclick="append('(')">(</button>
-            <button class="button operator" onclick="append(')')">)</button>
+<!--            <button class="button operator" onclick="append('^')">^</button>-->
+<!--            <button class="button operator" onclick="append('sqrt')">&radic;</button>-->
 
-        </div>
-    </div>
+
+<!--            <button class="button decimal" onclick="append('.')">.</button>-->
+<!--            <button class="button" onclick="append('0')">0</button>-->
+
+<!--            <button class="button equal" onclick="calculate()">enter</button>-->
+<!--            <button class="button operator" onclick="append('(')">(</button>-->
+<!--            <button class="button operator" onclick="append(')')">)</button>-->
+
+<!--        </div>-->
+<!--    </div>-->
 
 </body>
     <script src="https://unpkg.com/function-plot@1.22.2/dist/function-plot.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
     <script src="sketch.js"></script>
 </html>

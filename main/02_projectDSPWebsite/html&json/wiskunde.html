@@ -74,19 +74,16 @@
 
     <div class="toolSection">
         <div id="argand"></div>
-<!--        <input type="range" id="n" name="n" min="1" max="100">-->
-<!--        <br>-->
-<!--        <label for="n">Presets</label>-->
 
 
         <div class="calculator">
             <input type="text" id="display" class="display" disabled>
             <div class="buttons">
                 <button class="button clear" onclick="clearDisplay()">C</button>
+                <button class="button clear" onclick="backspace()"><--</button>
                 <button class="button special" onclick="append('e')">e</button>
                 <button class="button special" onclick="append('i')">i</button>
                 <button class="button special" onclick="append('&phi;')">&phi;</button>
-                <button class="button special" onclick="append('pi')">&pi;</button>
 
 
                 <button class="button" onclick="append('7')">7</button>
@@ -121,6 +118,20 @@
                 <button class="button operator" onclick="append(')')">)</button>
 
             </div>
+        </div>
+
+        <div id="functionPlot">
+            <h4> < Point plot</h4>
+            <h4> Function plot v</h4>
+            <input id="input-r" class="function-input" placeholder="1">
+             *
+            <input id="input-base" class="function-input" placeholder="e">
+            ^( i * &phi; *
+            <input id="input-a" class="function-input" placeholder="1">
+            )
+            <br>
+            <br>
+            <input type="range">
         </div>
 
     </div>
