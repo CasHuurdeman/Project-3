@@ -1,5 +1,7 @@
 let impulses = [];
 
+let magnitudes = [];
+let phase = [];
 
 const canvas1 = document.querySelector("#canvas1")
 const ctx1 = canvas1.getContext("2d");
@@ -112,6 +114,10 @@ button.addEventListener('click', () => {
     // if(impulses.length > 16)
 
     drawImpulses(impulses);
+
+    calculateFFT(impulses);
+
+    drawSpectrum(xScaleState, yScaleState);
 });
 
 drawGrid();
@@ -123,39 +129,50 @@ const canvas2 = document.querySelector("#canvas2")
 const ctx2 = canvas2.getContext("2d");
 
 
-let IR = [0.2, 0.3, 0.4,0.5,0.4,0.3,0.2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];
+function calculateFFT(impulseArray){
+    magnitudes = [];
+    phase = [];
 
-let ft = math.fft(IR);
+    let IR = impulseArray;
+    for(let i = 0; i < 2000; i++){ IR.push(0); }
 
-let magnitudes = [];
-let phase = [];
+    let ft = math.fft(IR);
 
-for(let i in ft){
-    let magnitude = math.sqrt(math.square(ft[i].re) + math.square(ft[i].im));
-    let arg = math.atan2(ft[i].im, ft[i].re);
-    magnitudes.push(magnitude);
-    phase.push(arg);
+    for(let i in ft){
+        let magnitude = math.sqrt(math.square(ft[i].re) + math.square(ft[i].im));
+        let arg = math.atan2(ft[i].im, ft[i].re);
+
+        //if under -90dB, draw ar -90dB
+        if(magnitude < 0.00003){ magnitude = 0.00003; }
+
+        magnitudes.push(magnitude);
+        phase.push(arg);
+    }
 }
-console.log(magnitudes);
-
-// for(let i = 0; i < 200; i++){
-//     magnitudes.push(0);
-//     phase.push(0);
-// }
 
 
+
+//========================================DRAWING THE MAGNITUDE============================================
 function drawSpectrum(xScale, yScale){
     // Source - https://stackoverflow.com/a/52112045
 
-    let magSize = magnitudes.length;//2 + 1;
+    ctx2.clearRect(0,0,canvas1.width, canvas1.height);
+    drawSpectrumGrid();
+
+    let magSize = magnitudes.length/2 + 1;
     let x,y;
-    ctx2.lineWidth = '25'
-    ctx2.strokeStyle = 'red';
-    ctx2.beginPath();
 
     switch (true){
         case(xScale === 'lin' && yScale === 'amp') :
 
+            drawLinScale();
+            drawAmpScale();
+
+            if(magnitudes.length === 0){ return -1; }
+
+            ctx2.beginPath();
+            ctx2.lineWidth = '25'
+            ctx2.strokeStyle = 'red';
 
             y = midY - (magnitudes[0] - 1) * Ysize/4;
             ctx2.moveTo(Xleft, y);
@@ -169,11 +186,20 @@ function drawSpectrum(xScale, yScale){
 
         case(xScale === 'log' && yScale === 'amp') :
 
+            drawLogScale();
+            drawAmpScale();
+
+            if(magnitudes.length === 0){ return -1; }
+
+            ctx2.beginPath();
+            ctx2.lineWidth = '25'
+            ctx2.strokeStyle = 'red';
+
             y = midY - (magnitudes[0] - 1) * Ysize/4;
             ctx2.moveTo(Xleft, y);
             for(let i = 1; i < magSize; i++){
                 y = midY - (magnitudes[i]-1) * Ysize/4;
-                x = Xleft +  math.log10(i/(magSize-1) * 24000)/math.log10(24000) * Xsize;
+                x = Xleft +  (math.log10(i/(magSize-1) * 24000) -1)/(math.log10(24000)-1) * Xsize;
                 ctx2.lineTo(x, y);
             }
 
@@ -181,10 +207,19 @@ function drawSpectrum(xScale, yScale){
 
         case(xScale === 'lin' && yScale === 'dB') :
 
-            y = midY - 20*math.log10(magnitudes[0]) * Ysize/90;
+            drawLinScale();
+            drawdBScale();
+
+            if(magnitudes.length === 0){ return -1; }
+
+            ctx2.beginPath();
+            ctx2.lineWidth = '25'
+            ctx2.strokeStyle = 'red';
+
+            y = midY - 20*math.log10(magnitudes[0]) * (0.5*Ysize/90);
             ctx2.moveTo(Xleft, y);
             for(let i = 1; i < magSize; i++){
-                y = midY - 20*math.log10(magnitudes[i]) * Ysize/90;
+                y = midY - 20*math.log10(magnitudes[i]) * (0.5*Ysize/90);
                 x = Xleft + i/(magSize-1) * Xsize;
                 ctx2.lineTo(x, y);
             }
@@ -193,11 +228,21 @@ function drawSpectrum(xScale, yScale){
 
         case(xScale === 'log' && yScale === 'dB') :
 
-            y = midY - 20*math.log10(magnitudes[0]) * Ysize/90;
+            drawLogScale();
+            drawdBScale();
+
+            if(magnitudes.length === 0){ return -1; }
+
+            ctx2.beginPath();
+            ctx2.lineWidth = '25'
+            ctx2.strokeStyle = 'red';
+
+            y = midY - 20*math.log10(magnitudes[0]) * (0.5*Ysize/90);
             ctx2.moveTo(Xleft, y);
             for(let i = 1; i < magSize; i++){
-                y = midY - 20*math.log10(magnitudes[i]) * Ysize/90;
-                x = Xleft +  math.log10(i/(magSize-1) * 24000)/math.log10(24000) * Xsize;
+                y = midY - 20*math.log10(magnitudes[i]) * (0.5*Ysize/90);
+                //TODO - x are to spread out at the beginning
+                x = Xleft +  (math.log10(i/(magSize -1) * 24000)-1)/(math.log10(24000) -1) * Xsize;
                 ctx2.lineTo(x, y);
             }
 
@@ -208,29 +253,46 @@ function drawSpectrum(xScale, yScale){
     ctx2.strokeStyle = 'black'
 }
 
-drawSpectrum('lin', 'amp');
 
-
-//ASSENSTELSEL
+//===================================ASSENSTELSEL======================================
 
 function drawSpectrumGrid(){
-    const lineWidth = 10;
-    ctx2.lineWidth = lineWidth;
+    ctx2.lineWidth = 10;
     ctx2.font = "130px serif";
+    ctx2.strokeStyle = 'black'
     ctx2.textAlign = "left";
 
 
     ctx2.beginPath();
     ctx2.strokeRect(Xleft,Ytop, Xsize,Ysize);
+    //
+    // let n = 1000;
+    // for(let i = 0; i < n; i++){
+    //     let xx = Xleft +  (math.log10(i/n * 24000) - 1)/(math.log10(24000) - 1) * Xsize;
+    //
+    //     ctx2.beginPath();
+    //     ctx2.strokeStyle = 'blue';
+    //     ctx2.lineWidth = 40;
+    //     ctx2.moveTo(xx, Ytop);
+    //     ctx2.lineTo(xx, Ybottom);
+    //     ctx2.stroke();
+    // }
 
+    ctx2.beginPath();
+        ctx2.strokeStyle = 'blue';
+        ctx2.moveTo(    1527.9304487456345
+            , Ytop);
+        ctx2.lineTo(   1527.9304487456345           , Ybottom);
+        ctx2.stroke();
 
-    drawAmplitude();
-    // drawLogScale();
-    // drawdBScale()
-    drawLinScale();
+    ctx2.lineWidth = 10;
+    ctx2.strokeStyle = 'black'
 }
 
+
+//=======================================DRAW AXES===============================================
 function drawLinScale(){
+
     const n1 = 4;
     for (let i = 0; i <= n1; i++){
         let x = i * Xsize/n1;
@@ -245,11 +307,10 @@ function drawLinScale(){
     }
 }
 
-
 function drawLogScale(){
-   //Find the log10 of samplerate and scale to that
+    //Find the log10 of samplerate and scale to that
 
-    const n = 11;
+    const n = 10;
     const scale = math.log10(24000) - 1;
 
     for(let j = 0; j < scale; j++){
@@ -267,7 +328,7 @@ function drawLogScale(){
                 ctx2.stroke();
 
                 //Draw the numbers
-                if( i === 10){
+                if( i === 9){
                     ctx2.textAlign = "left";
                     ctx2.fillText(String(math.pow(10, j + 2)), Xleft + a + x, Ybottom + 100);
                 }
@@ -281,6 +342,7 @@ function drawLogScale(){
 }
 
 function drawdBScale(){
+
     let dB = [-90, -45, 0, -45, -90]
 
     //GRID HORIZONTAL
@@ -300,7 +362,8 @@ function drawdBScale(){
     ctx2.fillText("dB", Xleft - 50, Ytop - 100);
 }
 
-function drawAmplitude(){
+function drawAmpScale(){
+
     let amp = [2, 1, 0, -1, -2]
 
     //GRID HORIZONTAL
@@ -317,9 +380,43 @@ function drawAmplitude(){
         ctx2.fillText(String(amp[i]), Xleft - 50, Ytop + 50 + y);
     }
 
-    ctx2.fillText("dB", Xleft - 50, Ytop - 100);
+    ctx2.fillText("amp", Xleft - 50, Ytop - 100);
 }
 
 
 
+//========================================BUTTONS===================================
+
+let xScaleState = 'log';
+let yScaleState = 'amp';
+document.getElementById("dBButton").addEventListener("click", () => {
+    yScaleState = 'dB'
+
+    drawSpectrum(xScaleState, yScaleState);
+})
+
+document.getElementById("ampButton").addEventListener("click", () => {
+    yScaleState = 'amp'
+
+    drawSpectrum(xScaleState, yScaleState);
+})
+
+document.getElementById("linScaleButton").addEventListener("click", () => {
+    xScaleState = 'lin'
+
+    drawSpectrum(xScaleState, yScaleState);
+})
+
+document.getElementById("logScaleButton").addEventListener("click", () => {
+    xScaleState = 'log'
+
+    drawSpectrum(xScaleState, yScaleState);
+})
+
+
+
+//INIT
 drawSpectrumGrid();
+drawAmpScale();
+drawLogScale();
+// drawSpectrum('lin', 'amp');
